@@ -1,0 +1,21 @@
+# 复制为 config.yaml 后改成自己的路径和开关
+paths:
+  profile: "自我画像.md"
+  journal: "日常手记.md"
+  patterns: "模式地图.md"
+  notes_dir: "觉察笔记/"
+  quotes: "金句库.md"
+
+save:
+  default_save: true          # 默认保存小结
+  respect_opt_out: true       # "只聊聊/不要记录"优先
+
+modules:
+  quotes: true                # 金句库（情绪低谷时递句子）
+  knowledge: false            # 知识卡片调用（有笔记库再开）
+  review: true                # 周期复盘
+  decision_review: false      # 统一决策回看
+
+privacy:
+  use_aliases: true           # 敏感人物用代号
+  never_record: []            # 不想进系统的主题

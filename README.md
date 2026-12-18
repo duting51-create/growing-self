@@ -32,7 +32,7 @@
 ## 怎么安装
 
 1. 下载这个仓库（点绿色 **Code** → **Download ZIP**，或 `git clone`）。
-2. 把里面的 `growing-self` 文件夹，放进你用的 AI Agent 的 skills 目录。
+2. 把里面的 `skill` 文件夹，放进你用的 AI Agent 的 skills 目录。
    - 不同工具目录位置不同，比如 Claude Code / WorkBuddy / Codex 各有自己的 skills 目录，按各自规则放即可。
 3. 新开一个对话，说一句「**开始了解我**」。它会引导你完成初始化。
 
